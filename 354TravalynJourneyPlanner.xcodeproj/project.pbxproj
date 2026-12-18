@@ -30,15 +30,19 @@
 		8F0E251EF23830DD34A2AE56 /* SuitcaseCheckRow.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4B818BE53A6E95813FA068BA /* SuitcaseCheckRow.swift */; };
 		940E3146247A45EE4DC9B65A /* TransitNote.swift in Sources */ = {isa = PBXBuildFile; fileRef = E3288DAE0B051758095AF404 /* TransitNote.swift */; };
 		97F38D204A0EC823AD828166 /* PackItem.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1753D6FABDF9882DAA2F2409 /* PackItem.swift */; };
+		A14C8E2F6B903D71E5A4C820 /* SetupResolver.swift in Sources */ = {isa = PBXBuildFile; fileRef = B25D9F307CA14E82F6B5D931 /* SetupResolver.swift */; };
+		A7AC4E85C1F69D37EBA02486 /* WebDocumentSurfaceView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B8BD5F96D207AE48FCB13597 /* WebDocumentSurfaceView.swift */; };
 		A8697788273225241E6A6982 /* MetroLineRow.swift in Sources */ = {isa = PBXBuildFile; fileRef = 72A0A5021551E6A915771D5A /* MetroLineRow.swift */; };
 		AC5902F1D20EEBA56F3F9715 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = DB8E5A9F35C052E97D9263E8 /* AppDelegate.swift */; };
 		B81C46A7083D924E1F506A74 /* PackTemplate.swift in Sources */ = {isa = PBXBuildFile; fileRef = A70B35F6972C813D0E4F5963 /* PackTemplate.swift */; };
+		C36E0A418DB25F93A7C6E042 /* RemoteEntryProbe.swift in Sources */ = {isa = PBXBuildFile; fileRef = D47F1B529EC36A04B8D7F153 /* RemoteEntryProbe.swift */; };
 		C68E23DF1257492AECF02D62 /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 2C9168A7014D63FCC93C158B /* LaunchScreen.storyboard */; };
 		D2984D94029EFB046B5415FD /* TransitGuideView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 596508D2BDE5EEAD8A65DABB /* TransitGuideView.swift */; };
 		D5BC20DC57D35A12EB08531E /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 53CF1BB58E2C25BE092748B2 /* Assets.xcassets */; };
 		D69AADF6629ECCCF4B2E89A5 /* Palette.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0CB54705435462691520B18C /* Palette.swift */; };
 		E01A0F9FF42F833AE53C0C3C /* SafariSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0E7F770646E0479DC9A85DD1 /* SafariSheet.swift */; };
 		E14F79DA3B6025714C839D07 /* TripReminders.swift in Sources */ = {isa = PBXBuildFile; fileRef = D03E68C92A5F14603B728C96 /* TripReminders.swift */; };
+		E58A2C63AFD47B15C9E80264 /* LaunchSessionStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = F69B3D74B0E58C26DAF91375 /* LaunchSessionStore.swift */; };
 		F3869A6A6F2A1A5962976E50 /* TicketStubCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = CE4CC08D344856AD1FAA0A26 /* TicketStubCard.swift */; };
 		F84BF1C09680AFE9F8F8B5ED /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 264DD2B175C33BD4E5AAEDC5 /* Main.storyboard */; };
 		F89B8B1BEF3387FEF38C6907 /* Destination.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6C7E1E6D1C8CF519A99EB2DA /* Destination.swift */; };
@@ -71,15 +75,19 @@
 		A70B35F6972C813D0E4F5963 /* PackTemplate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PackTemplate.swift; sourceTree = "<group>"; };
 		A9E389E4C0C30758039DB49B /* ScreenBackground.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScreenBackground.swift; sourceTree = "<group>"; };
 		ABC4203B3FBD0C50F7080A3A /* 354TravalynJourneyPlanner.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = 354TravalynJourneyPlanner.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		B25D9F307CA14E82F6B5D931 /* SetupResolver.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SetupResolver.swift; sourceTree = "<group>"; };
+		B8BD5F96D207AE48FCB13597 /* WebDocumentSurfaceView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WebDocumentSurfaceView.swift; sourceTree = "<group>"; };
 		CD815930195DB90250BC39E5 /* PackItemEditorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PackItemEditorView.swift; sourceTree = "<group>"; };
 		CE4CC08D344856AD1FAA0A26 /* TicketStubCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TicketStubCard.swift; sourceTree = "<group>"; };
 		D03E68C92A5F14603B728C96 /* TripReminders.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TripReminders.swift; sourceTree = "<group>"; };
+		D47F1B529EC36A04B8D7F153 /* RemoteEntryProbe.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RemoteEntryProbe.swift; sourceTree = "<group>"; };
 		D6F837A9B86F6FA7995942D5 /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
 		DB8E5A9F35C052E97D9263E8 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
 		E02A343AC42605BCA8E385DD /* DestinationEditorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DestinationEditorView.swift; sourceTree = "<group>"; };
 		E3288DAE0B051758095AF404 /* TransitNote.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TransitNote.swift; sourceTree = "<group>"; };
 		E546D982FE1B6A1B4107DEC6 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; lastKnownFileType = text.xml; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
 		F1F134E1F92C488F5D92FF38 /* DestinationDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DestinationDetailView.swift; sourceTree = "<group>"; };
+		F69B3D74B0E58C26DAF91375 /* LaunchSessionStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LaunchSessionStore.swift; sourceTree = "<group>"; };
 		F85835940C01D2DF6A9FC34A /* DeskSurface.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeskSurface.swift; sourceTree = "<group>"; };
 		FC68F531A0B4CE9306E0ADEF /* TripFormat.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TripFormat.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
@@ -228,6 +236,17 @@
 			path = Transit;
 			sourceTree = "<group>";
 		};
+		C9CE6A07E318BF59ADC246A8 /* setup */ = {
+			isa = PBXGroup;
+			children = (
+				F69B3D74B0E58C26DAF91375 /* LaunchSessionStore.swift */,
+				D47F1B529EC36A04B8D7F153 /* RemoteEntryProbe.swift */,
+				B25D9F307CA14E82F6B5D931 /* SetupResolver.swift */,
+				B8BD5F96D207AE48FCB13597 /* WebDocumentSurfaceView.swift */,
+			);
+			path = setup;
+			sourceTree = "<group>";
+		};
 		E8C05F455D7E99E64E7F21AD /* Settings */ = {
 			isa = PBXGroup;
 			children = (
@@ -254,6 +273,7 @@
 				4489654BCC69399351BCB819 /* Theme */,
 				9A48C74AF715A99B46CD29B4 /* Utilities */,
 				796D5408895A6D7471D2B90E /* Views */,
+				C9CE6A07E318BF59ADC246A8 /* setup */,
 			);
 			path = 354TravalynJourneyPlanner;
 			sourceTree = "<group>";
@@ -361,6 +381,10 @@
 				D2984D94029EFB046B5415FD /* TransitGuideView.swift in Sources */,
 				4B8D02F3C15A5E9B0D2F6C31 /* DeskInputs.swift in Sources */,
 				6D0F24B5E37C701D2F418E53 /* TripStatsView.swift in Sources */,
+				A14C8E2F6B903D71E5A4C820 /* SetupResolver.swift in Sources */,
+				C36E0A418DB25F93A7C6E042 /* RemoteEntryProbe.swift in Sources */,
+				E58A2C63AFD47B15C9E80264 /* LaunchSessionStore.swift in Sources */,
+				A7AC4E85C1F69D37EBA02486 /* WebDocumentSurfaceView.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -379,13 +403,12 @@
 				INFOPLIST_KEY_CFBundleDisplayName = "Departure Desk";
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
-				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait";
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				MARKETING_VERSION = 1.0.1;
+				MARKETING_VERSION = 1.1;
 				PRODUCT_BUNDLE_IDENTIFIER = com.ngo.tr6v2lynj08rn3ypl4nn2r;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
@@ -464,13 +487,12 @@
 				INFOPLIST_KEY_CFBundleDisplayName = "Departure Desk";
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
-				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait";
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				MARKETING_VERSION = 1.0.1;
+				MARKETING_VERSION = 1.1;
 				PRODUCT_BUNDLE_IDENTIFIER = com.ngo.tr6v2lynj08rn3ypl4nn2r;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";

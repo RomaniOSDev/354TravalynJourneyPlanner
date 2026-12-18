@@ -3,16 +3,18 @@ import SwiftUI
 
 class SceneDelegate: UIResponder, UIWindowSceneDelegate, UIGestureRecognizerDelegate {
     var window: UIWindow?
+    private var setupResolver: SetupResolver?
 
     func scene(_ scene: UIScene, willConnectTo session: UISceneSession, options connectionOptions: UIScene.ConnectionOptions) {
-        guard let windowScene = (scene as? UIWindowScene) else {return}
+        guard let windowScene = (scene as? UIWindowScene) else { return }
         window = UIWindow(windowScene: windowScene)
-        window?.rootViewController = UIHostingController(rootView: ContentView())
-        window?.makeKeyAndVisible()
+        setupResolver = SetupResolver(window: window)
+        window?.rootViewController = setupResolver?.resolveEntryViewController()
         let tap = UITapGestureRecognizer(target: self, action: #selector(dismissKeyboardFromTap))
         tap.cancelsTouchesInView = false
         tap.delegate = self
         window?.addGestureRecognizer(tap)
+        window?.makeKeyAndVisible()
     }
 
     func gestureRecognizer(_ gestureRecognizer: UIGestureRecognizer, shouldReceive touch: UITouch) -> Bool {
